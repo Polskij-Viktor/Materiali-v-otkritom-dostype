@@ -1,2 +1,2 @@
-# KomfortnijChatik
-Etot projekt pozvolyaet perepisuvatsa c moimi lybimimi tovarishami
+# Материалы домашнего задания в открытом доступе
+
